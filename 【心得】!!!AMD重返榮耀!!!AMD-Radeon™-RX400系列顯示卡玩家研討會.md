@@ -10,7 +10,7 @@
 AMD 亞太區開發者技術支援經理
 AMD亞太區的業務經理(我們是來硬的!!)
 ASUS產品經理
-[IMG]http://www.cbbimg.com/out.php/i187538_232734bnmi3mmnhniygo73.jpg.thumb.jpg[/IMG]
+![](http://www.cbbimg.com/out.php/i187538_232734bnmi3mmnhniygo73.jpg.thumb.jpg)
 
 
 
