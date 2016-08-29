@@ -72,7 +72,7 @@ amd athlon x4 870k vs 860k
 ASUS ROG Strix RX 460 for cool and efficient eSports gaming
 ![](http://www.cbbimg.com/out.php/i187550_232817n15lgluau6f1l11a.jpg.thumb.jpg)
 
-[url]https://www.asus.com/Graphics-Cards/ROG-STRIX-RX460-O4G-GAMING/[/url]
+https://www.asus.com/Graphics-Cards/ROG-STRIX-RX460-O4G-GAMING/
 !?小魯的眼睛業障太重嗎？
 ![](http://www.cbbimg.com/out.php/i187549_232913flrwmaggam8fwz9w.jpg.thumb.jpg)
 最高幾乎不到130w(遊戲中)也太低了吧!?,
@@ -99,7 +99,7 @@ RX460還有支援AMD Video codec Engine H264遊戲錄影
 
 
 不過可惜的是我也只能附上其他大大的評測給各位參考，
-([url]http://www.xfastest.com/forum.ph[/url] ... 2&highlight=460)
+(http://www.xfastest.com/forum.ph[/url] ... 2&highlight=460)
 因為小魯我還在存錢買zen(希望不要太貴)，
 最後讓我們一起大喊
 !!!AMD重返榮耀!!!
