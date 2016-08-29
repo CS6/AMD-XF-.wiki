@@ -33,13 +33,13 @@ GTX1080單卡主V.S. RX-480雙卡主機
 
 
 480*2在Benchmark的表現勝過1080
-[IMG]http://www.cbbimg.com/out.php/i187548_233139bs7jbsbqvb3rj3bz.jpg.thumb.jpg[/IMG]
+![](http://www.cbbimg.com/out.php/i187548_233139bs7jbsbqvb3rj3bz.jpg.thumb.jpg)
 
 請問現在RX480還有超抽問題嗎?
 官方表示已經沒了!!!!
 
 再來是480VR試玩!!!!!
-[IMG]http://www.cbbimg.com/out.php/i187542_232742xut5wtiqfwnijff7.jpg.thumb.jpg[/IMG]
+![](http://www.cbbimg.com/out.php/i187542_232742xut5wtiqfwnijff7.jpg.thumb.jpg[/IMG]
 
 搭配[Oculus]的頭盔
 小魯沒有玩到有點可惜
@@ -48,7 +48,7 @@ GTX1080單卡主V.S. RX-480雙卡主機
 想必也是有不錯的體驗 470vs960 殺手試玩
 其實這樣比好像不太公平...
 可是A卡的畫面好讚啊!!!!
-[IMG]http://www.cbbimg.com/out.php/i187544_232719sfiucfb0bqpzlslw.jpg.thumb.jpg[/IMG]
+![](http://www.cbbimg.com/out.php/i187544_232719sfiucfb0bqpzlslw.jpg.thumb.jpg)
 (個人偏好問題)(小魯的手機&技術不好，傷眼不付醫藥費)
 可惜抽獎沒抽到470.....
 不得不提到AMD的CrossFire技術...
@@ -70,20 +70,20 @@ GTX1080單卡主V.S. RX-480雙卡主機
 測試的規格為
 amd athlon x4 870k vs 860k 
 ASUS ROG Strix RX 460 for cool and efficient eSports gaming
-[IMG]http://www.cbbimg.com/out.php/i187550_232817n15lgluau6f1l11a.jpg.thumb.jpg[/IMG]
+![](http://www.cbbimg.com/out.php/i187550_232817n15lgluau6f1l11a.jpg.thumb.jpg)
 
 [url]https://www.asus.com/Graphics-Cards/ROG-STRIX-RX460-O4G-GAMING/[/url]
 !?小魯的眼睛業障太重嗎？
-[IMG]http://www.cbbimg.com/out.php/i187549_232913flrwmaggam8fwz9w.jpg.thumb.jpg[/IMG]
+![](http://www.cbbimg.com/out.php/i187549_232913flrwmaggam8fwz9w.jpg.thumb.jpg)
 最高幾乎不到130w(遊戲中)也太低了吧!?,
 但是大大們當然不會滿意w，馬上特效全開再來測一次
 130~160↓(遊戲中 )
-[IMG]http://www.cbbimg.com/out.php/i187541_232909atitvtzsz00utqqq.jpg.thumb.jpg[/IMG]
+![](http://www.cbbimg.com/out.php/i187541_232909atitvtzsz00utqqq.jpg.thumb.jpg)
 fps 竟然還有40~60
-[IMG]http://www.cbbimg.com/out.php/i187547_233004dmuyjtq3ih8s88um.jpg.thumb.jpg[/IMG]
-[IMG]http://www.cbbimg.com/out.php/i187546_232954pt6wtpz2w6s7l26s.jpg.thumb.jpg[/IMG]
+![](http://www.cbbimg.com/out.php/i187547_233004dmuyjtq3ih8s88um.jpg.thumb.jpg)
+![](http://www.cbbimg.com/out.php/i187546_232954pt6wtpz2w6s7l26s.jpg.thumb.jpg)
 而且華碩的ROG Strix RX 460 還貼心附上了fan的4pin，
-[IMG]http://www.cbbimg.com/out.php/i187545_232058j5iod5g9ly995lxl.jpg.thumb.jpg[/IMG]
+![](http://www.cbbimg.com/out.php/i187545_232058j5iod5g9ly995lxl.jpg.thumb.jpg)
 主機板fan太少的朋友們終於也可以用大機殼啦~~(像我之前P100配FM2的....
 (雖然代價是要外接電源)
 而且還不只如此,
@@ -92,7 +92,7 @@ fps 竟然還有40~60
 AMD表示(我們是來硬的!!)!!!
 而且還有2g/4g gddr5 記憶體供大家選擇
 (不是3.5G,也不是3G喔!!!
-[IMG]http://www.cbbimg.com/out.php/i187538_232734bnmi3mmnhniygo73.jpg.thumb.jpg[/IMG]
+![](http://www.cbbimg.com/out.php/i187538_232734bnmi3mmnhniygo73.jpg.thumb.jpg)
 RX460還有支援AMD Video codec Engine H264遊戲錄影
 還有附XSplit的試用
 
@@ -108,4 +108,4 @@ RX460還有支援AMD Video codec Engine H264遊戲錄影
 
 附上有獎徵答拿到的Radeon™衣服
 下次穿去聽NV的活動好像不錯(被拖走
-[IMG]http://www.cbbimg.com/out.php/i187543_232046eltipup4ww4ppl2t.jpg.thumb.jpg[/IMG]
+![](http://www.cbbimg.com/out.php/i187543_232046eltipup4ww4ppl2t.jpg.thumb.jpg)
