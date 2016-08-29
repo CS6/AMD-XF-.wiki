@@ -39,7 +39,7 @@ GTX1080單卡主V.S. RX-480雙卡主機
 官方表示已經沒了!!!!
 
 再來是480VR試玩!!!!!
-![](http://www.cbbimg.com/out.php/i187542_232742xut5wtiqfwnijff7.jpg.thumb.jpg[/IMG]
+![](http://www.cbbimg.com/out.php/i187542_232742xut5wtiqfwnijff7.jpg.thumb.jpg)
 
 搭配[Oculus]的頭盔
 小魯沒有玩到有點可惜
